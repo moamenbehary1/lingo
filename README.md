@@ -4,6 +4,10 @@ A clean, responsive Flutter learning app UI built with a feature-based architect
 
 ## Screenshots
 
+| App Icon | Splash Screen |
+| :---: | :---: |
+| ![App Icon](<!-- Add App Icon screenshot path here -->) | ![Splash Screen](<!-- Add Splash Screen screenshot path here -->) |
+
 | Home | Profile | Settings |
 | :---: | :---: | :---: |
 | ![Home Screenshot](<!-- Add Home screenshot path here -->) | ![Profile Screenshot](<!-- Add Profile screenshot path here -->) | ![Settings Screenshot](<!-- Add Settings screenshot path here -->) |
