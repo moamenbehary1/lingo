@@ -10,7 +10,8 @@ A clean, responsive Flutter learning app UI built with a feature-based architect
 
 | Home | Profile | Settings |
 | :---: | :---: | :---: |
-| ![Home Screenshot](<!-- Add Home screenshot path here -->) | ![Profile Screenshot](<!-- Add Profile screenshot path here -->) | ![Settings Screenshot](<!-- Add Settings screenshot path here -->) |
+|<img width="130" height="280" alt="image" src="https://github.com/user-attachments/assets/9a69d765-45f5-43ee-9ce7-991c8af991a1" />| <img width="130" height="280" alt="image" src="https://github.com/user-attachments/assets/0bbfe27a-2024-4d3f-9a16-ed6e3b61de12" /> | <img width="130" height="280" alt="image" src="https://github.com/user-attachments/assets/f3bea54e-15b8-4c67-a3b7-1b92fdf2d6c5" />
+ 
 
 ## Features
 
