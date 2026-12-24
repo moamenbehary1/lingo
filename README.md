@@ -6,7 +6,7 @@ A clean, responsive Flutter learning app UI built with a feature-based architect
 
 | App Icon | Splash Screen |
 | :---: | :---: |
-| ![App Icon](<!-- Add App Icon screenshot path here -->) | ![Splash Screen](<!-- Add Splash Screen screenshot path here -->) |
+|<img width="101" height="121" alt="image" src="https://github.com/user-attachments/assets/e981d052-3c17-486f-976d-b9aab5570154" />| <img width="336" height="761" alt="image" src="https://github.com/user-attachments/assets/9ba7fe27-498a-416e-9102-19c7c735d79f" />|
 
 | Home | Profile | Settings |
 | :---: | :---: | :---: |
