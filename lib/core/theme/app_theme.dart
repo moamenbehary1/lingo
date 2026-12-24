@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'app_color.dart';
-
-abstract class AppTheme {
+class AppTheme {
   static final light = ThemeData(
     colorScheme: ColorScheme.fromSeed(
       seedColor: AppColor.primary,
