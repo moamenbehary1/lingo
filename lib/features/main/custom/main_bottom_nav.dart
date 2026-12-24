@@ -1,4 +1,4 @@
-import 'package:easy_localization/easy_localization.dart';
+﻿import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lingo/core/theme/app_color.dart';
@@ -16,7 +16,6 @@ class MainBottomNav extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = AppColor.of(context);
 
     final items = [
       (icon: Icons.home_outlined, activeIcon: Icons.home_rounded, label: 'home'.tr()),
@@ -27,8 +26,8 @@ class MainBottomNav extends StatelessWidget {
     return Container(
       padding: EdgeInsets.symmetric(vertical: 10.h),
       decoration: BoxDecoration(
-        color: c.card,
-        border: Border(top: BorderSide(color: c.border)),
+        color: AppColor.card,
+        border: Border(top: BorderSide(color: AppColor.border)),
       ),
       child: SafeArea(
         top: false,
@@ -46,12 +45,12 @@ class MainBottomNav extends StatelessWidget {
                   Container(
                     padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 6.h),
                     decoration: BoxDecoration(
-                      color: selected ? c.primarySoft : Colors.transparent,
+                      color: selected ? AppColor.primarySoft : Colors.transparent,
                       borderRadius: BorderRadius.circular(20.r),
                     ),
                     child: Icon(
                       selected ? item.activeIcon : item.icon,
-                      color: c.text,
+                      color: AppColor.text,
                       size: 24.sp,
                     ),
                   ),
@@ -61,7 +60,7 @@ class MainBottomNav extends StatelessWidget {
                     style: AppTextStyle.label.copyWith(
                       fontSize: 12.sp,
                       fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
-                      color: c.text,
+                      color: AppColor.text,
                     ),
                   ),
                 ],

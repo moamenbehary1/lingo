@@ -1,4 +1,4 @@
-import 'package:easy_localization/easy_localization.dart';
+﻿import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lingo/core/theme/app_color.dart';
@@ -17,7 +17,6 @@ class _SettingsBodyState extends State<SettingsBody> {
 
   @override
   Widget build(BuildContext context) {
-    final c = AppColor.of(context);
     final isArabic = context.locale.languageCode == 'ar';
 
     return SingleChildScrollView(
@@ -30,7 +29,7 @@ class _SettingsBodyState extends State<SettingsBody> {
             style: AppTextStyle.title.copyWith(
               fontSize: 22.sp,
               fontWeight: FontWeight.w500,
-              color: c.text,
+              color: AppColor.text,
             ),
           ),
           SizedBox(height: 22.h),
@@ -39,7 +38,7 @@ class _SettingsBodyState extends State<SettingsBody> {
             style: AppTextStyle.body.copyWith(
               fontSize: 14.sp,
               fontWeight: FontWeight.w500,
-              color: c.textSecondary,
+              color: AppColor.textSecondary,
             ),
           ),
           SizedBox(height: 10.h),
@@ -49,14 +48,14 @@ class _SettingsBodyState extends State<SettingsBody> {
             onTap: () => setState(() => _isDark = !_isDark),
             trailing: Switch(
               value: _isDark,
-              activeTrackColor: c.primary,
-              activeThumbColor: c.onPrimary,
-              inactiveThumbColor: c.textSecondary,
+              activeTrackColor: AppColor.primary,
+              activeThumbColor: AppColor.onPrimary,
+              inactiveThumbColor: AppColor.textSecondary,
               inactiveTrackColor: Colors.transparent,
               trackOutlineColor: WidgetStateProperty.resolveWith(
                 (states) => states.contains(WidgetState.selected)
-                    ? c.primary
-                    : c.textSecondary,
+                    ? AppColor.primary
+                    : AppColor.textSecondary,
               ),
               onChanged: (value) => setState(() => _isDark = value),
             ),
@@ -67,7 +66,7 @@ class _SettingsBodyState extends State<SettingsBody> {
             style: AppTextStyle.body.copyWith(
               fontSize: 14.sp,
               fontWeight: FontWeight.w500,
-              color: c.textSecondary,
+              color: AppColor.textSecondary,
             ),
           ),
           SizedBox(height: 10.h),
@@ -76,10 +75,10 @@ class _SettingsBodyState extends State<SettingsBody> {
             title: 'language'.tr(),
             trailing: PopupMenuButton<Locale>(
               initialValue: context.locale,
-              color: c.card,
+              color: AppColor.card,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(14.r),
-                side: BorderSide(color: c.border),
+                side: BorderSide(color: AppColor.border),
               ),
               onSelected: (locale) {
                 context.setLocale(locale);
@@ -89,14 +88,14 @@ class _SettingsBodyState extends State<SettingsBody> {
                   value: const Locale('en'),
                   child: Text(
                     'English',
-                    style: AppTextStyle.body.copyWith(color: c.text),
+                    style: AppTextStyle.body.copyWith(color: AppColor.text),
                   ),
                 ),
                 PopupMenuItem(
                   value: const Locale('ar'),
                   child: Text(
                     'العربية',
-                    style: AppTextStyle.body.copyWith(color: c.text),
+                    style: AppTextStyle.body.copyWith(color: AppColor.text),
                   ),
                 ),
               ],
@@ -107,13 +106,13 @@ class _SettingsBodyState extends State<SettingsBody> {
                     isArabic ? 'العربية' : 'English',
                     style: AppTextStyle.cardTitle.copyWith(
                       fontSize: 14.sp,
-                      color: c.primary,
+                      color: AppColor.primary,
                     ),
                   ),
                   SizedBox(width: 2.w),
                   Icon(
                     Icons.arrow_drop_down_rounded,
-                    color: c.primary,
+                    color: AppColor.primary,
                     size: 20.sp,
                   ),
                 ],

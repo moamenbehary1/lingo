@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lingo/core/theme/app_color.dart';
 import 'package:lingo/core/theme/app_text_style.dart';
@@ -19,15 +19,14 @@ class ProfileInfoCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = AppColor.of(context);
 
     return Container(
       width: double.infinity,
       padding: EdgeInsets.symmetric(horizontal: 14.w, vertical: 14.h),
       decoration: BoxDecoration(
-        color: c.card,
+        color: AppColor.card,
         borderRadius: BorderRadius.circular(18.r),
-        border: Border.all(color: c.border, width: 1.w),
+        border: Border.all(color: AppColor.border, width: 1.w),
       ),
       child: Row(
         children: [
@@ -35,12 +34,12 @@ class ProfileInfoCard extends StatelessWidget {
             width: 46.w,
             height: 46.w,
             decoration: BoxDecoration(
-              color: c.primarySoft,
+              color: AppColor.primarySoft,
               borderRadius: BorderRadius.circular(14.r),
             ),
             child: Icon(
               icon,
-              color: c.primary,
+              color: AppColor.primary,
               size: 22.sp,
             ),
           ),
@@ -53,7 +52,7 @@ class ProfileInfoCard extends StatelessWidget {
                   label,
                   style: AppTextStyle.cardTitle.copyWith(
                     fontSize: 15.sp,
-                    color: c.text,
+                    color: AppColor.text,
                   ),
                 ),
                 SizedBox(height: 2.h),
@@ -62,7 +61,7 @@ class ProfileInfoCard extends StatelessWidget {
                   textDirection: forceLtrValue ? TextDirection.ltr : null,
                   style: AppTextStyle.body.copyWith(
                     fontSize: 13.sp,
-                    color: c.textSecondary,
+                    color: AppColor.textSecondary,
                   ),
                 ),
               ],

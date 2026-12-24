@@ -1,4 +1,4 @@
-import 'package:easy_localization/easy_localization.dart';
+﻿import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lingo/core/theme/app_color.dart';
@@ -12,7 +12,6 @@ class HomeBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = AppColor.of(context);
 
     final courses = [
       const CourseModel(
@@ -42,7 +41,7 @@ class HomeBody extends StatelessWidget {
             style: AppTextStyle.title.copyWith(
               fontSize: 22.sp,
               fontWeight: FontWeight.w500,
-              color: c.text,
+              color: AppColor.text,
             ),
           ),
           SizedBox(height: 20.h),
@@ -52,7 +51,7 @@ class HomeBody extends StatelessWidget {
             'my_courses'.tr(),
             style: AppTextStyle.title.copyWith(
               fontSize: 19.sp,
-              color: c.text,
+              color: AppColor.text,
             ),
           ),
           SizedBox(height: 14.h),

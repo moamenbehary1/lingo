@@ -1,4 +1,4 @@
-import 'package:easy_localization/easy_localization.dart';
+﻿import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lingo/core/theme/app_color.dart';
@@ -11,7 +11,6 @@ class ProfileBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = AppColor.of(context);
 
     return SingleChildScrollView(
       padding: EdgeInsets.symmetric(horizontal: 18.w, vertical: 16.h),
@@ -23,7 +22,7 @@ class ProfileBody extends StatelessWidget {
             style: AppTextStyle.title.copyWith(
               fontSize: 22.sp,
               fontWeight: FontWeight.w500,
-              color: c.text,
+              color: AppColor.text,
             ),
           ),
           SizedBox(height: 20.h),
@@ -34,7 +33,7 @@ class ProfileBody extends StatelessWidget {
                   width: 100.w,
                   height: 100.w,
                   decoration: BoxDecoration(
-                    color: c.primarySoft,
+                    color: AppColor.primarySoft,
                     shape: BoxShape.circle,
                   ),
                   clipBehavior: Clip.antiAlias,
@@ -48,7 +47,7 @@ class ProfileBody extends StatelessWidget {
                   'Ahmed Ali',
                   style: AppTextStyle.headline.copyWith(
                     fontSize: 22.sp,
-                    color: c.text,
+                    color: AppColor.text,
                   ),
                 ),
                 SizedBox(height: 2.h),
@@ -56,7 +55,7 @@ class ProfileBody extends StatelessWidget {
                   'job_title'.tr(),
                   style: AppTextStyle.body.copyWith(
                     fontSize: 15.sp,
-                    color: c.textSecondary,
+                    color: AppColor.textSecondary,
                   ),
                 ),
               ],
@@ -99,8 +98,8 @@ class ProfileBody extends StatelessWidget {
             child: FilledButton(
               onPressed: () {},
               style: FilledButton.styleFrom(
-                backgroundColor: c.primary,
-                foregroundColor: c.onPrimary,
+                backgroundColor: AppColor.primary,
+                foregroundColor: AppColor.onPrimary,
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(16.r),
                 ),
@@ -109,7 +108,7 @@ class ProfileBody extends StatelessWidget {
                 'edit_profile'.tr(),
                 style: AppTextStyle.button.copyWith(
                   fontSize: 15.sp,
-                  color: c.onPrimary,
+                  color: AppColor.onPrimary,
                 ),
               ),
             ),

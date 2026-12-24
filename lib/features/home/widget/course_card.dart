@@ -1,4 +1,4 @@
-import 'package:easy_localization/easy_localization.dart';
+﻿import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lingo/core/theme/app_color.dart';
@@ -20,7 +20,6 @@ class CourseCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = AppColor.of(context);
 
     return GestureDetector(
       onTap: onTap,
@@ -28,9 +27,9 @@ class CourseCard extends StatelessWidget {
       child: Container(
         padding: EdgeInsets.symmetric(horizontal: 14.w, vertical: 14.h),
         decoration: BoxDecoration(
-          color: c.card,
+          color: AppColor.card,
           borderRadius: BorderRadius.circular(18.r),
-          border: Border.all(color: c.border, width: 1.w),
+          border: Border.all(color: AppColor.border, width: 1.w),
         ),
         child: Row(
           children: [
@@ -52,7 +51,7 @@ class CourseCard extends StatelessWidget {
                     title,
                     style: AppTextStyle.cardTitle.copyWith(
                       fontSize: 16.sp,
-                      color: c.text,
+                      color: AppColor.text,
                     ),
                   ),
                   SizedBox(height: 2.h),
@@ -60,7 +59,7 @@ class CourseCard extends StatelessWidget {
                     'lessons_count'.tr(args: ['$lessonsCount']),
                     style: AppTextStyle.body.copyWith(
                       fontSize: 13.sp,
-                      color: c.textSecondary,
+                      color: AppColor.textSecondary,
                     ),
                   ),
                 ],
@@ -68,7 +67,7 @@ class CourseCard extends StatelessWidget {
             ),
             Icon(
               Icons.chevron_right_rounded,
-              color: c.textSecondary,
+              color: AppColor.textSecondary,
               size: 24.sp,
             ),
           ],

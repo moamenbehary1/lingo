@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lingo/core/theme/app_color.dart';
 import 'package:lingo/core/theme/app_text_style.dart';
@@ -15,15 +15,14 @@ class StatCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = AppColor.of(context);
 
     return Expanded(
       child: Container(
         padding: EdgeInsets.symmetric(horizontal: 8.w, vertical: 16.h),
         decoration: BoxDecoration(
-          color: c.card,
+          color: AppColor.card,
           borderRadius: BorderRadius.circular(18.r),
-          border: Border.all(color: c.border, width: 1.w),
+          border: Border.all(color: AppColor.border, width: 1.w),
         ),
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -32,7 +31,7 @@ class StatCard extends StatelessWidget {
               value,
               style: AppTextStyle.title.copyWith(
                 fontSize: 21.sp,
-                color: c.primary,
+                color: AppColor.primary,
               ),
             ),
             SizedBox(height: 2.h),
@@ -42,7 +41,7 @@ class StatCard extends StatelessWidget {
               overflow: TextOverflow.ellipsis,
               style: AppTextStyle.label.copyWith(
                 fontSize: 12.sp,
-                color: c.textSecondary,
+                color: AppColor.textSecondary,
               ),
             ),
           ],
